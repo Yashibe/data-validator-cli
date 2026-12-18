@@ -22,3 +22,6 @@ htmlcov/
 
 # Python tooling caches
 .ruff_cache/
+
+# Generated application output
+output/
